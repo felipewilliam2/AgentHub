@@ -1,0 +1,5 @@
+{
+  "name": "AgentHub - Travel Agent Marketplace",
+  "description": "A SaaS platform that connects travelers with expert travel agents. Travelers post their trip requests and receive custom-tailored proposals powered by AI, while agents get access to a stream of qualified leads.",
+  "requestFramePermissions": []
+}
